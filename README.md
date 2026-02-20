@@ -18,4 +18,4 @@ Este proyecto es una página web responsiva que muestra las ciudades natales de 
 
 ## Enlace a GitHub Pages
 
-https://ecanoc-97.github.io/web_project_homeland/
+https://ecanoc-97.github.io/web_project_homeland_base/
